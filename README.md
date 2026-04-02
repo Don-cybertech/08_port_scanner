@@ -281,7 +281,7 @@ The HTML report includes:
 
 -LinkedIn: (https://www.linkedin.com/in/egwu-donatus-achema-8a9251378/)
 
--Gmail:(donatusachema@gmail.com)
+-Gmail: (donatusachema@gmail.com)
 
 Part of: Cybersecurity Portfolio
 
