@@ -273,8 +273,17 @@ The HTML report includes:
 
 ## Author
 
-**Egwu Donatus Achema** — Cybersecurity Student | Python Developer
+**Egwu Donatus Achema** 
+
+— Cybersecurity Analyst | Python Developer
+
 - GitHub: [@Don-cybertech](https://github.com/Don-cybertech)
+
+-LinkedIn: (https://www.linkedin.com/in/egwu-donatus-achema-8a9251378/)
+
+-Gmail:(donatusachema@gmail.com)
+
+Part of: Cybersecurity Portfolio
 
 > *"Know your network before your attacker does."*
 
